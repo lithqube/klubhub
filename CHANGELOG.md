@@ -34,12 +34,9 @@ project adheres to [Semantic Versioning](https://semver.org/).
   terms allow cold B2B outreach. Until then a send answers
   `422 outreach_not_permitted`. `OUTREACH_MAX_PER_DAY` (default 50) caps sends
   per tenant. See `docs/OUTREACH-PROVIDER.md`.
-- `docker-compose.prod.yml` defaults `IMAGE_TAG` to `v1.3.0`. This is the
-  first tag published automatically when it was pushed, for `linux/amd64` and
-  `linux/arm64`; on x86 set `APP_PLATFORM=linux/amd64`. See
-  `docs/container-images.md`.
-- The same tag publishes `ghcr.io/lithqube/klubhub-promoter-api:v1.3.0`.
-  KlubHub Promoter is a preview: no versioned Promoter release exists yet.
+- No `v1.3.0` image was published for either product: the image builds failed
+  the Trivy gate. Use `v1.3.1`.
+- KlubHub Promoter is a preview: no versioned Promoter release exists yet.
 
 ### Added
 
