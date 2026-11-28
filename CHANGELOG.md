@@ -6,6 +6,22 @@ project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [1.3.1] - 2026-11-28
+
+### Security
+
+- Both runtime images upgrade `libpam-modules` (CVE-2025-6020) and
+  `libzstd1` (CVE-2026-124851) from Debian security updates. These fixable HIGH
+  findings failed the Trivy gate on the `v1.3.0` tag, so `v1.3.0` was never
+  published to GHCR; `v1.3.1` is the first published 1.3 release.
+
+### Upgrade notes
+
+- `docker-compose.prod.yml` defaults `IMAGE_TAG` to `v1.3.1` (amd64 and
+  arm64). Everything in 1.3.0 below applies; there are no new migrations.
+- The same tag publishes `ghcr.io/lithqube/klubhub-promoter-api:v1.3.1`
+  (preview).
+
 ## [1.3.0] - 2026-11-25
 
 ### Upgrade notes
