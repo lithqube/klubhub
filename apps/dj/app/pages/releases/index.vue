@@ -106,7 +106,7 @@ async function create(): Promise<void> {
           :to="item.to"
           class="shrink-0 px-2 py-1 border border-outline/60 font-terminal text-[9px] uppercase tracking-terminal text-tertiary hover:text-primary hover:border-primary"
         >
-          {{ item.date }} · {{ item.label }}
+          {{ item.date.slice(0, 10) }} · {{ item.label }}
         </NuxtLink>
       </div>
     </section>
